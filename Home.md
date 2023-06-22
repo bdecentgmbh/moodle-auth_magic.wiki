@@ -31,7 +31,7 @@ The Magic Authentication Pro plugin is an enhanced version of the Magic Authenti
 
 3. **Campaigns**: The Campaigns feature allows users with the appropriate capabilities, such as site managers, to create registration forms. These forms can be customized visually, including the addition of a logo, text, and background image. You can pre-set profile information, define form fields, set up enrolments, and assignments, and even manage capacity within the campaigns.
 
-4. **Allow User to Use Username for Login**: By enabling this feature, users have the option to enter their username instead of their email address in the login form. The plugin will determine the corresponding email address for the provided username and send the magic link to that associated email address. A global setting controls this behaviour.
+4. **Allow User to Use Username for Login**: By enabling this feature, users have the option to enter their username instead of their email address in the login form. The plugin will determine the corresponding email address for the provided username and send the magic link to that associated email address. A global setting controls this behavior.
 
 5. **Button Position**: This feature allows you to configure the position of the "Get a magic link" button on the login page. You can choose to display the button in the normal position, below the username field, or below the password field, depending on your preference.
 
@@ -218,7 +218,7 @@ Parent Users can access the user list through their profile settings. By going t
 ![manager_01-manager_01-Public-profile (1)](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/cb5b99b4-6732-4609-96d8-b56f40bf2fbd)
 
 
-The Magic User Accounts feature offers a convenient way to manage users with magic authentication. Authorized users with the appropriate capabilities can access a user list and perform various actions such as editing, deleting, suspending, copying invitation links, sending invitation links and Override invitation links.
+The Magic User Accounts feature offers a convenient way to manage users with magic authentication. Authorized users with the appropriate capabilities can access a user list and perform various actions such as editing, deleting, suspending, copying invitation links, sending invitation links and Overriding invitation links.
 
 1. **Firstname / Lastname**: Displays the user's first name and last name.
 
@@ -368,11 +368,11 @@ The concept of magic campaigns in Magic authentication allows users to create cu
 5. Once you have configured all the settings for the campaign, click on the "Save changes" button to create the campaign.
 
 
-**In Magic Campaigns, there are two capabilities that control access to the campaign list**:
+**In Magic Campaigns, two capabilities control access to the campaign list**:
 
-1. **"local/magic:viewcampaignlists"**: This capability is assigned to admins or managers, granting them the permission to view all campaigns. With this capability, they can see the list of all campaigns created by different campaign owners.
+1. **"local/magic:viewcampaignlists"**: This capability is assigned to admins or managers, permitting them to view all campaigns. With this capability, they can see the list of all campaigns created by different campaign owners.
 
-2. **"local/magic:viewcampaignownerlists"** : This capability is assigned to campaign owners, allowing them to view their own campaigns only. Campaign owners will be able to see the campaigns they have created and manage them, but they won't have access to campaigns created by other users.
+2. **"local/magic:viewcampaignownerlists"** : This capability is assigned to campaign owners, allowing them to view their campaigns only. Campaign owners will be able to see the campaigns they have created and manage them, but they won't have access to campaigns created by other users.
 
 **Each campaign can be customized using the following settings**:
 
@@ -463,7 +463,7 @@ Each form field can be configured with the following options:
 
 - **Cohort**: A multi-select field populated with all cohorts on the site level context, allowing the selection of cohorts to be assigned to the user accounts created through the campaign.
 
-- **Global roles**: A multi-select field populated with all roles available on the site context level,, allowing the selection of roles to be assigned to the user accounts created through the campaign.
+- **Global roles**: A multi-select field populated with all roles available on the site context level, allowing the selection of roles to be assigned to the user accounts created through the campaign.
 
 - **Campaign owner account**:  A select field populated with all users on the site, allowing the selection of a user who will be assigned as the parent to the user accounts created through the campaign.
 
@@ -581,13 +581,13 @@ By following these troubleshooting hints, you should be able to diagnose and res
 
 - Added "Login via Magic Links" functionality, allowing users to log in using unique magic links instead of traditional credentials.
 
-- Implemented "List of Magic Links" feature, providing users with a convenient overview of all their generated magic links.
+- Implemented the "List of Magic Links" feature, providing users with a convenient overview of all their generated magic links.
 
-- Introduced "Quick Registration" option, allowing users to create an account effortlessly by simply entering their email address.
+- Introduced the "Quick Registration" option, allowing users to create an account effortlessly by simply entering their email addresses.
 
 **[1.1] - 2023-04-05**
 
-- Added the option to use username for login
+- Added the option to use a username for login
 
 - Improved the position of the "Get magic link" button.
 
@@ -595,7 +595,7 @@ By following these troubleshooting hints, you should be able to diagnose and res
 
 **[1.2] - 2023-06-22**
 
-- Introduce Magic Login Page feature
+- Introduce the Magic Login Page feature
 
 - Added magic registration functionality
 
