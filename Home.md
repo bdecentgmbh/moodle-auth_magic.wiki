@@ -31,7 +31,7 @@ The Magic Authentication Pro plugin is an enhanced version of the Magic Authenti
 
 3. **Campaigns**: The Campaigns feature allows users with the appropriate capabilities, such as site managers, to create registration forms. These forms can be customized visually, including the addition of a logo, text, and background image. You can pre-set profile information, define form fields, set up enrolments, and assignments, and even manage capacity within the campaigns.
 
-4. **Allow User to Use Username for Login**: By enabling this feature, users have the option to enter their username instead of their email address in the login form. The plugin will determine the corresponding email address for the provided username and send the magic link to that associated email address. A global setting controls this behavior.
+4. **Allow User to Use Username for Login**: By enabling this feature, users have the option to enter their username instead of their email address in the login form. The plugin will determine the corresponding email address for the provided username and send the magic link to that associated email address. A global setting controls this behaviour.
 
 5. **Button Position**: This feature allows you to configure the position of the "Get a magic link" button on the login page. You can choose to display the button in the normal position, below the username field, or below the password field, depending on your preference.
 
@@ -41,7 +41,7 @@ The Magic Authentication Pro plugin is an enhanced version of the Magic Authenti
 
 8. **Quick Registration**: The Quick Registration feature facilitates a streamlined registration process by allowing users to quickly create accounts using their email addresses without the need for additional profile information. This can be useful in scenarios where minimal user information is required.
 
-9. **Magic user accounts**: The Magic User Accounts offers a convenient interface for managing users with magic authentication, with options to view and modify user information, control access, and perform essential administrative tasks. This list includes users with magic authentication enabled and authorized to access Moodle using this method.
+9. **Magic user accounts**: The Magic User Accounts offer a convenient interface for managing users with magic authentication, with options to view and modify user information, control access, and perform essential administrative tasks. This list includes users with magic authentication enabled and authorized to access Moodle using this method.
 
 # Installation and initial setup
 
@@ -107,7 +107,8 @@ Go to "*`Site administration > Plugins > Authentication > Magic authentication`*
     **Note**:  The duration is set to 0, indicating that the login links will never expire.
 <br>
 
-![m-311-Administration-Plugins-Authentication-Magic-authentication](https://github.com/vasanthlmsace/auth_magic/assets/87360436/4c8aa011-dd98-4844-b113-db22cb4ddff6)
+![m-311-Administration-Plugins-Authentication-Magic-authentication](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/582af813-70be-4eed-92d9-f404d354595a)
+
 
 #### Pro Configurations:
 
@@ -163,7 +164,8 @@ Go to "*`Site administration > Plugins > Authentication > Magic authentication`*
 
     This setting allows you to display a footer at the bottom of the magic custom login page that contains additional information and links.
 
-![m-311-Administration-Plugins-Authentication-Magic-authentication (1)](https://github.com/vasanthlmsace/auth_magic/assets/87360436/c403f781-0098-421e-8e6e-e49230e81c4e)
+![m-311-Administration-Plugins-Authentication-Magic-authentication (1)](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/060a7684-59f9-4de8-bb6a-8b27bfaf38c7)
+
 
 # Feature
 
@@ -171,7 +173,8 @@ Go to "*`Site administration > Plugins > Authentication > Magic authentication`*
 
 Quick Registration is a convenient feature in Moodle that allows for fast and efficient user registration and enrollment into a course. It simplifies the process by enabling users to register and join a course in just one step. The feature is accessible to users with the appropriate capability in the context, ensuring that only authorized individuals can utilize it.
 
-![Quick_registration](https://github.com/vasanthlmsace/auth_magic/assets/87360436/f1cfb783-5333-4323-b512-a2cfc30574bc)
+![Quick_registration](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/1e27eaf1-483e-40d6-95cd-98e803613b48)
+
 
 To use Quick Registration, the user must have the capability
 "*`local/magic:cansitequickregistration`*" at the site level
@@ -182,11 +185,12 @@ The Quick Registration feature is available in two locations within Moodle: at t
 
 At the site level, site administrators can access it through the "*`Site administration > Users > Accounts > Quick registration`*".
 
-![register_sitelevel-png-1366×625-](https://github.com/vasanthlmsace/auth_magic/assets/87360436/6dfae82e-62e3-4f55-9cad-0202ef9c1313)
+![register_sitelevel-png-1366×625-](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/28985527-e3cc-458a-973e-69d99f5ab96f)
+
 
 Within a course, participants can access it by clicking on the "*`Quick registration`*" button located next to the "Enrol users" option.
 
-![Demo-course-01-Participants](https://github.com/vasanthlmsace/auth_magic/assets/87360436/d67a8cca-cf56-4fca-bbd5-eee0769847cd)
+![Demo-course-01-Participants](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/6b3770ae-205c-4671-847a-40fe43c91677)
 
 
 ## Feature: Magic User Accounts
@@ -199,20 +203,19 @@ The Magic User Accounts feature is available in two locations within the site:
 
 Site administrators can access the user list by navigating to "*`Site admin > Users > Accounts > Magic user accounts`*".
 
-![m-311-Administration-Search](https://github.com/vasanthlmsace/auth_magic/assets/87360436/03bcb1c4-81dc-4ee8-b769-eaeccb5ef887)
-
+![m-311-Administration-Search](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/cc8cc807-e445-4d49-bd05-2b68bfdedb98)
 
 Users with site-level contexts, such as managers, can also access the user list through their profile settings.
 By going to "*`Profile > Magic Authentication > My user accounts`*" users with the manager role can manage the magic authentication users associated with their profile. This access is specific to site-level contexts, and the capability required is "*`local/magic:viewloginlinks`*".
 
-![manager_01-manager_01-Public-profile](https://github.com/vasanthlmsace/auth_magic/assets/87360436/4b918a94-f833-4981-b891-a428deaa1255)
-
+![manager_01-manager_01-Public-profile](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/75f7314d-d91e-47bb-8e00-341f0ca3c870)
 
 2. **Parent Level Access**:
 
 Parent Users can access the user list through their profile settings. By going to "*`Profile > Magic Authentication > My user accounts`*" parents can view and manage the magic authentication users that are linked to their parent account. This access is specific to user-level contexts, and the capability required is "*`local/magic:viewchildloginlinks`*".
 
-![manager_01-manager_01-Public-profile (1)](https://github.com/vasanthlmsace/auth_magic/assets/87360436/361ffe1f-b65c-4760-895a-a89b5a11ae51)
+
+![manager_01-manager_01-Public-profile (1)](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/cb5b99b4-6732-4609-96d8-b56f40bf2fbd)
 
 
 The Magic User Accounts feature offers a convenient way to manage users with magic authentication. Authorized users with the appropriate capabilities can access a user list and perform various actions such as editing, deleting, suspending, copying invitation links, sending invitation links and Override invitation links.
@@ -262,7 +265,7 @@ The Magic User Accounts feature offers a convenient way to manage users with mag
 
         - User-level capability required: "local/magic:childusersetlinkexpirytime"
 
-![listusers](https://github.com/vasanthlmsace/auth_magic/assets/87360436/9207f016-06eb-4ec9-bf5e-ddfa9e48fee8)
+![listusers](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/5b45296e-4090-47fe-a09c-5793c62950ee)
 
 
 ## Feature: Magic Login Page
@@ -281,7 +284,8 @@ To access the custom Magic login page in Magic Authentication, follow these step
 
 
 
-![magic_custom_login](https://github.com/vasanthlmsace/auth_magic/assets/87360436/9f9350c9-be65-441b-9a1a-4874a1f5f831)
+![magic_custom_login](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/40279b3b-ed2f-4b23-a400-a264766e5620)
+
 
 
 
@@ -290,27 +294,31 @@ The magic login page offers a simplified and intuitive login experience by reque
 
 To sign in, please enter your email address. If the email address belongs to an account that supports a specific authentication method, additional input elements will be displayed accordingly based on the associated authentication method.
 
-![Moodle-411-Demo-Log-in-to-the-site](https://github.com/vasanthlmsace/auth_magic/assets/87360436/e3f05b21-ecc2-43f5-a817-dae29cf2ca95)
+![Moodle-411-Demo-Log-in-to-the-site](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/e9107223-9972-4df4-8444-99c268d30750)
+
 
 
 If the email address belongs to an account that supports magic login and is not a privileged user, or if there is no account associated with the entered email address and Magic Pro is configured to Create user accounts, you will be able to obtain the magic login link after entering the email address.
 
-![magic_account_login](https://github.com/vasanthlmsace/auth_magic/assets/87360436/c9e4cd51-a6a0-4987-9b4d-7b2a5c6dba54)
+![magic_account_login](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/d67fea3b-32d0-4efc-8035-f4ffebe28108)
+
 
 
 If the email address belongs to an account that does not support magic login, you will be required to enter your password.
 
-![manual_account_login](https://github.com/vasanthlmsace/auth_magic/assets/87360436/271fa1ba-e038-4cb8-a8bb-255ee46f9dd2)
+![manual_account_login](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/23729240-4645-4385-ba8c-2e7539093614)
+
 
 
 If the email address belongs to a privileged user account that supports magic login, you will be prompted to enter your password before obtaining the magic login link via email.
 
-![magic_privillage_account](https://github.com/vasanthlmsace/auth_magic/assets/87360436/e5410a17-7f01-4f77-ba67-6228dd649721)
+![magic_privillage_account](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/a27398e8-7ee0-411b-8b96-86fa0e7f8eae)
+
 
 
 If the email address belongs to an account that uses an identity provider for authentication, the appropriate button associated with that identity provider will be displayed.
 
-![oauth_account](https://github.com/vasanthlmsace/auth_magic/assets/87360436/38611450-c6cd-434b-8856-0194afba4cc1)
+![oauth_account](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/90360904-cbe8-42d6-9da0-1f7474da8096)
 
 
 ## Feature: Magic Sign Up
@@ -325,7 +333,7 @@ To enable Magic Sign Up in Magic Authentication, follow these steps:
 3. Enable the "Auto create users" setting to allow users to register automatically.
 4. Save the changes.
 
-![M411-Administration-Plugins-Local-plugins-Magic-authentication-pro-Magic-Sign-Up](https://github.com/vasanthlmsace/auth_magic/assets/87360436/9b4eb9ae-88c4-4a4c-a13f-e47895799a48)
+![M411-Administration-Plugins-Local-plugins-Magic-authentication-pro-Magic-Sign-Up](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/d9f58f61-c802-4bce-a25e-06f9b7770ee1)
 
 
 By default, the "Auto create users" checkbox is set to false. In this default state:
@@ -337,18 +345,17 @@ However, when the "Auto create users" checkbox is set to true:
 - Users who enter an email address that does not belong to an existing account will receive a magic registration link.
 
 
-![Moodle 411 Demo_ Log in to the site](https://github.com/vasanthlmsace/auth_magic/assets/87360436/2c2890a1-e13d-4619-821f-2d08363512df)
+![Moodle 411 Demo_ Log in to the site](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/055f2243-beb5-4dd9-8ec2-7dba0968259c)
 
 
 ## Feature: Magic Campaigns
 
 The concept of magic campaigns in Magic authentication allows users to create customized registration forms for specific purposes or events. The campaigns provide the flexibility to customize various aspects of the registration form to meet specific requirements. Participants can sign up using the customized registration forms of each campaign, allowing for a personalized and efficient registration experience aligned with the campaign.
 
-![campaign_view (1)](https://github.com/vasanthlmsace/auth_magic/assets/87360436/04f822ca-0994-4e7a-b79f-40c1df906b1c)
+![campaign_view (1)](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/6227ba94-1ecc-4a11-8601-d1e9b5052507)
 
 
-
-![form-left-full](https://github.com/vasanthlmsace/auth_magic/assets/87360436/a73fef7a-023c-4e17-a34d-a666b9661694)
+![form-left-full](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/834ef76e-a055-41ce-bed8-057bc6d083d3)
 
 
 
@@ -363,7 +370,8 @@ Each campaign can be customized using the following settings:
 
 - Comments: An optional text editor field to include additional comments or instructions.
 
-![campaign_general_settings](https://github.com/vasanthlmsace/auth_magic/assets/87360436/116313cf-e080-412c-b8af-e6eef5c95d32)
+![campaign_general_settings](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/35386238-f119-40bf-9003-ec01113077fb)
+
 
 
 **Availability Settings**:
@@ -394,7 +402,8 @@ Each campaign can be customized using the following settings:
 
     **Note**: Campaign owners can set a password to secure their campaign. The password can be entered manually by the participant or submitted as a parameter in the campaign link. By using the link icon on the campaigns list page, campaign owners can generate a tokenized link that includes the password as a parameter. This allows for a convenient way to share the campaign with others while pre-filling the password field.
 
-![campaign_available](https://github.com/vasanthlmsace/auth_magic/assets/87360436/299b8c49-04f4-42ef-af9f-de2d7dab190e)
+![campaign_available](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/5d7bb2a0-fa84-4fcf-a24d-7ab7a2adf7dc)
+
 
 
 **Appearance Settings**:
@@ -411,7 +420,8 @@ Each campaign can be customized using the following settings:
 
 - Form Position: A checkbox field that allows campaign owners to define the placement of the registration form on the signup page.
 
-![campaign_apperaence](https://github.com/vasanthlmsace/auth_magic/assets/87360436/9dfb552c-a1c5-47fb-a4d4-afbedb3d904b)
+![campaign_apperaence](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/b6a41456-128f-4d21-95d3-f7ba967bf029)
+
 
 
 **Form fields**
@@ -430,7 +440,8 @@ Each form field can be configured with the following options:
 
 5. **Hidden (use other field's value)**: The field will not be visible on the campaign signup form, but its value will be determined by the selected value of another selected field.
 
-![campaign_formfields](https://github.com/vasanthlmsace/auth_magic/assets/87360436/3884d54b-24ce-4f03-a35d-ad817bc022b6)
+![campaign_formfields](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/2f26d689-bcc5-4ddc-8547-6cabf46593bf)
+
 
 
 **Assignments Settings**:
@@ -441,7 +452,7 @@ Each form field can be configured with the following options:
 
 - **Campaign owner account**:  A select field populated with all users on the site, allowing the selection of a user who will be assigned as the parent to the user accounts created through the campaign.
 
-![campaign_assign](https://github.com/vasanthlmsace/auth_magic/assets/87360436/e85f56d3-1996-461f-93ea-64292c79bf1d)
+![campaign_assign](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/5d06641c-3f8e-4048-903a-006ede64315b)
 
 
 
@@ -451,7 +462,8 @@ Each form field can be configured with the following options:
 
 - **Consent statement**: A text input to enter the consent statement.
 
-![campaign_privacy](https://github.com/vasanthlmsace/auth_magic/assets/87360436/fd1e9374-625d-4e82-9c91-23d0d5653b3c)
+![campaign_privacy](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/6e229923-a0ef-463e-a4f6-e8e47552b032)
+
 
 
 **Welcome Message Settings**:
@@ -463,7 +475,8 @@ Each form field can be configured with the following options:
 - **Also send to campaign owner**: A checkbox to determine whether the welcome message should also be sent to the campaign owner.
 
 
-![campaign_welcome](https://github.com/vasanthlmsace/auth_magic/assets/87360436/be3c59aa-ea09-45db-812f-f9e2d42be639)
+![campaign_welcome](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/96d86cb0-0eb3-41f9-a1b9-034fe44fbcf6)
+
 
 
 **Follow-up Message Settings**:
@@ -474,6 +487,7 @@ Each form field can be configured with the following options:
 
 - **Also send to campaign owner**: A checkbox to determine whether the follow-up message should also be sent to the campaign owner.
 
-![campaign_followup](https://github.com/vasanthlmsace/auth_magic/assets/87360436/0ae6dd16-6474-4471-b608-7bacbb50595c)
+![campaign_followup](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/5a9b62e5-99a4-4503-b5dd-725d05fe4396)
+
 
 
