@@ -359,7 +359,25 @@ The concept of magic campaigns in Magic authentication allows users to create cu
 
 
 
-Each campaign can be customized using the following settings:
+**To create a Magic campaign in Magic Authentication, please follow these steps**:
+
+1. Log in to your Moodle site using your administrator credentials.
+2. Navigate to "Site Administration > Plugins > Local plugins > Magic authentication pro > Manage campaigns".
+3. On the campaign list page, click on the "Create campaign" button.
+4. The campaign form will be displayed, allowing you to customize the settings and details for the new campaign.
+5. Once you have configured all the settings for the campaign, click on the "Save changes" button to create the campaign.
+
+
+![campaign_list-1-png-1366×795-](https://github.com/bdecentgmbh/moodle-auth_magic/assets/87360436/dc84c32b-1237-4d15-b305-3258d8aadf5e)
+
+
+**In Magic Campaigns, there are two capabilities that control access to the campaign list**:
+
+1. **"local/magic:viewcampaignlists"**: This capability is assigned to admins or managers, granting them permission to view all campaigns. With this capability, they can see the list of all campaigns created by different campaign owners.
+
+2. **"local/magic:viewcampaignownerlists"** : This capability is assigned to campaign owners, allowing them to view their own campaigns only. Campaign owners will be able to see the campaigns they have created and manage them, but they won't have access to campaigns created by other users.
+
+**Each campaign can be customized using the following settings**:
 
 
 **General Settings**:
