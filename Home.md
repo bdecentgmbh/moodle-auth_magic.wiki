@@ -368,12 +368,9 @@ The concept of magic campaigns in Magic authentication allows users to create cu
 5. Once you have configured all the settings for the campaign, click on the "Save changes" button to create the campaign.
 
 
-![campaign_list-1-png-1366×795-](https://github.com/bdecentgmbh/moodle-auth_magic/assets/87360436/dc84c32b-1237-4d15-b305-3258d8aadf5e)
-
-
 **In Magic Campaigns, there are two capabilities that control access to the campaign list**:
 
-1. **"local/magic:viewcampaignlists"**: This capability is assigned to admins or managers, granting them permission to view all campaigns. With this capability, they can see the list of all campaigns created by different campaign owners.
+1. **"local/magic:viewcampaignlists"**: This capability is assigned to admins or managers, granting them the permission to view all campaigns. With this capability, they can see the list of all campaigns created by different campaign owners.
 
 2. **"local/magic:viewcampaignownerlists"** : This capability is assigned to campaign owners, allowing them to view their own campaigns only. Campaign owners will be able to see the campaigns they have created and manage them, but they won't have access to campaigns created by other users.
 
@@ -509,3 +506,97 @@ Each form field can be configured with the following options:
 
 
 
+# Best Practices and Tips:
+
+1. **Generate Unique and Secure Links:**
+
+    - Ensure that each magic login link generated is unique to maintain security.
+    - Implement proper tokenization techniques to prevent unauthorized access.
+
+2. **Design for Simplicity and Clarity:**
+
+    - Create a clean and user-friendly custom login page.
+    - Avoid cluttered layouts or excessive design elements that may confuse or overwhelm users.
+
+3. **Simplify the Registration Process:**
+
+    - Minimize the number of required fields during quick registration to streamline the process.
+    - Collect only essential information initially and allow users to complete their profiles later if necessary.
+
+4. **Customize Form Fields:**
+
+    - Customize the form fields to collect the specific information required for each campaign.
+    - Determine the fields that are required, optional, or hidden based on the campaign's goals.
+
+5. **Streamline Account Creation:**
+
+    - Design the signup process to be seamless and user-friendly.
+    - Minimize the number of steps and required fields to encourage participation.
+
+# Troubleshooting and Support:
+
+By following these troubleshooting hints, you should be able to diagnose and resolve common issues with the Magic Authentication plugin in Moodle. If you continue to experience issues, consider reaching out to the Moodle community or contacting the support team for the Magic Authentication plugin for further assistance.
+
+1. **Verify Plugin Installation** :
+
+    - Ensure that the Magic Authentication plugin is installed correctly and activated on your Moodle site.
+
+    - Check for any error messages during the installation process and consult the plugin documentation for troubleshooting steps.
+
+
+2. **Check Plugin Compatibility**:
+
+    - Ensure that the Magic Authentication plugin is compatible with your Moodle version.
+
+    - Check for any plugin updates or patches that may address compatibility issues.
+
+3. **Review Plugin Configuration:**
+
+    - Double-check the plugin settings and configuration options.
+
+    - Verify that the required settings are correctly set, such as email templates, login page customization, and campaign configurations.
+
+4. **Review Error Logs** :
+
+    - Check the Moodle error logs for any relevant error messages related to the Magic Authentication plugin.
+
+    - Look for any specific error codes or messages that can help identify the issue.
+
+5. **Disable Other Plugins** :
+
+    - Temporarily disable other plugins to check if any conflicts or interference are causing the issue.
+
+    - Enable plugins one by one to identify if a specific plugin is causing the problem.
+
+6. **Update and Patch**:
+
+    - Keep the Magic Authentication plugin up to date by applying any available updates or patches.
+
+    - Developers often release updates to address bugs, improve performance, and add new features.
+
+
+# Changelog:
+
+**[1.0] - Initial Release - 2022-09-29**
+
+- Added "Login via Magic Links" functionality, allowing users to log in using unique magic links instead of traditional credentials.
+
+- Implemented "List of Magic Links" feature, providing users with a convenient overview of all their generated magic links.
+
+- Introduced "Quick Registration" option, allowing users to create an account effortlessly by simply entering their email address.
+
+**[1.1] - 2023-04-05**
+
+- Added the option to use username for login
+
+- Improved the position of the "Get magic link" button.
+
+- Added the ability to manually override the expiration time for magic links
+
+**[1.2] - 2023-06-22**
+
+- Introduce Magic Login Page feature
+
+- Added magic registration functionality
+
+- Implemented campaigns feature
