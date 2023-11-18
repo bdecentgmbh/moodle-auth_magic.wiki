@@ -75,7 +75,7 @@ Alternatively, you can also install the Magic Authentication Pro plugin manually
 
 1. Download the [**Magic Authentication Pro**](https://bdecent.de/product/magic-authentication-pro/) plugin from the Moodle plugins repository
 2. Unzip the downloaded file.
-3. Upload the magic folder to the "*`moodle/local`*" directory on your Moodle server.
+3. Upload the magic folder to the "*`moodle/auth`*" directory on your Moodle server.
 4. Log in to your Moodle site as an administrator.
 5. Go to "*`Site administration > Notifications`*".
 6. Follow the prompts to install the plugin.
