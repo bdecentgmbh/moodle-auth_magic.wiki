@@ -129,7 +129,9 @@ Go to "*`Site administration > Plugins > Authentication > Magic authentication`*
 
 <br>
 
-![m-311-Administration-Plugins-Authentication-Magic-authentication](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/582af813-70be-4eed-92d9-f404d354595a)
+
+![magic-general-setting-free](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/9a3e1c85-1a5d-4056-878d-f2ca6f0423dc)
+
 
 
 #### General Configurations (Pro):
@@ -181,7 +183,7 @@ Go to "*`Site administration > Plugins > Authentication > Magic authentication`*
 
 7. **Campaign owner role**:
 
-    Select a campaign owner role for magical campaign.
+    Select a campaign owner role for a magic campaign.
 
 #### Relative role assignments:
 
@@ -200,7 +202,8 @@ Go to "*`Site administration > Plugins > Authentication > Magic authentication`*
     When enabled, it automatically creates user information provided in the user "profile fields" if the user does not exist and assigns them as relative role users.
 
 
-![m-311-Administration-Plugins-Authentication-Magic-authentication (1)](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/060a7684-59f9-4de8-bb6a-8b27bfaf38c7)
+![magic-general-setting-pro](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/23202422-7735-4074-9d97-8860d1121f0b)
+
 
 
 # Feature
@@ -482,6 +485,9 @@ The concept of magic campaign in Magic authentication allows users to create cus
 
    - Partial: After signing up for the campaign, the specific user will be logged in. However, for subsequent logins, the user needs to confirm their account via email.
 
+![security](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/3be2773b-1092-46c5-afa1-be0551ed85d0)
+
+
 **Payment**
 
 1. **Type**: Specifies whether the campaign is free or paid using the multi-select option.
@@ -491,14 +497,19 @@ The concept of magic campaign in Magic authentication allows users to create cus
      - Currency: Choose the currency for the fee from the multi-select option.
      - Account: The registration fee will be paid to the selected account in the multi-select option.
 
+![payment](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/c7fe44a1-d015-4820-b793-14a6f637176e)
+
+
 **Redirect after form submission**
 
-1. **Redirect after form submission**: This settings determines if the user shall be redirected to a summary page after submitting the form.
+1. **Redirect after form submission**: This setting determines if the user shall be redirected to a summary page after submitting the form.
     - No redirect: After submitting the campaign, the summary page content is displayed on the same page.
    - Redirect to the summary page: After submitting the campaign, the user is redirected to the summary page.
      - Summary page content: Enter the summary content in the text area field that you want to display on the page.
    - Redirect to the URL: After submitting the campaign, the user is redirected to the specified URL page.
      - Redirect to URL: Enter the URL to which the user should be redirected after submission.
+
+![redirect](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/958e51ea-d06c-4f5d-8d14-3e76c3481342)
 
 **Form fields**
 
@@ -518,7 +529,7 @@ Each form field can be configured with the following options:
 
 6. **Authentication method**: This setting determines the authentication method used when the user logs in. Only enabled authentication plugins should be chosen, otherwise the user will no longer be able to log in. To block the user from logging in, select "No login".
 
-![campaign_formfields](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/2f26d689-bcc5-4ddc-8547-6cabf46593bf)
+![form-fields](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/c7c678ba-8499-4ca9-a0d1-dd9db47adbe1)
 
 
 **Assignments**:
