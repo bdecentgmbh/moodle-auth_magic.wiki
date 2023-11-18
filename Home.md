@@ -202,7 +202,8 @@ Go to "*`Site administration > Plugins > Authentication > Magic authentication`*
     When enabled, it automatically creates user information provided in the user "profile fields" if the user does not exist and assigns them as relative role users.
 
 
-![magic-general-setting-pro](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/23202422-7735-4074-9d97-8860d1121f0b)
+![magic-general-setting-pro](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/c00471d8-931e-4d66-ba39-0cb9c1154e42)
+
 
 
 
