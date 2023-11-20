@@ -327,7 +327,7 @@ To access the custom Magic login page in Magic Authentication, follow these step
 6. Save the changes.
 
 
-![alternat-login](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/c844e3c0-9a96-4a40-9a3f-9fd5b6c0a4ec)
+![alternate-login](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/241b1782-baec-418f-b9d3-ace254461ee6)
 
 
 
