@@ -185,6 +185,10 @@ Go to "*`Site administration > Plugins > Authentication > Magic authentication`*
 
     Select a campaign owner role for a magic campaign.
 
+
+![magic-general-setting-pro](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/a8af3f5b-5f49-4ed0-a613-544eef09e85a)
+
+
 #### Relative role assignments:
 Create a user context role and a profile field with a text type for the role. Assign the corresponding profile field to each user context role. Provide the user email ID or other values (based on the account identifier) for the users. Once the profile fields are mapped with roles, and the user profile is filled with the parent user's email ID, the Auth Magic plugin will assign the parent user to the user.
 
