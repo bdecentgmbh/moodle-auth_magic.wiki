@@ -201,7 +201,8 @@ Create a user context role and a profile field with a text type for the role. As
     When enabled, it automatically creates user information provided in the user "profile fields" if the user does not exist and assigns them as relative role users.
 
 
-![magic-general-setting-pro](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/c00471d8-931e-4d66-ba39-0cb9c1154e42)
+![relative_role_assign](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/b13afa2c-aeaf-4a9d-95c1-2454ad805986)
+
 
 
 
