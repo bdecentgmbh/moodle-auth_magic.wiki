@@ -186,7 +186,7 @@ Go to "*`Site administration > Plugins > Authentication > Magic authentication`*
     Select a campaign owner role for a magic campaign.
 
 
-![magic-general-setting-pro](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/a8af3f5b-5f49-4ed0-a613-544eef09e85a)
+![magic-general-setting-pro](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/a385e95c-0894-4c19-adb4-a293b5b8522d)
 
 
 #### Relative role assignments:
