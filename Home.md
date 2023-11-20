@@ -371,7 +371,7 @@ To enable Magic Sign Up in Magic Authentication, follow these steps:
 3. Enable the "Auto create users" setting to allow users to register automatically.
 4. Save the changes.
 
-![M411-Administration-Plugins-Local-plugins-Magic-authentication-pro-Magic-Sign-Up](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/d9f58f61-c802-4bce-a25e-06f9b7770ee1)
+![M411-Administration-Plugins-Auth-plugins-Magic-authentication-pro-Magic-Sign-Up](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/d9f58f61-c802-4bce-a25e-06f9b7770ee1)
 
 
 By default, the "Auto create users" checkbox is set to false. In this default state:
