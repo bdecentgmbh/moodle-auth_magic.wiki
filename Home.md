@@ -399,6 +399,7 @@ The concept of magic campaign in Magic authentication allows users to create cus
 
 ![form-left-full](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/834ef76e-a055-41ce-bed8-057bc6d083d3)
 
+![View Campaign](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/5f5b71a9-0eef-48fc-be76-db6f0dda6df7)
 
 
 **To create a Magic campaign in Magic Authentication, please follow these steps**:
@@ -531,8 +532,6 @@ Each form field can be configured with the following options:
 4. **Hidden (use default)**: The field will not be visible on the campaign signup form, but a default value will be used for this field in the backend.
 
 5. **Hidden (use other field's value)**: The field will not be visible on the campaign signup form, but its value will be determined by the selected value of another selected field.
-
-6. **Authentication method**: This setting determines the authentication method used when the user logs in. Only enabled authentication plugins should be chosen, otherwise the user will no longer be able to log in. To block the user from logging in, select "No login".
 
 ![form-fields](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/c7c678ba-8499-4ca9-a0d1-dd9db47adbe1)
 
