@@ -565,34 +565,35 @@ The concept of magic campaign in Magic authentication allows users to create cus
     - Course1: Selecting the course will enroll the user in the selected course after signing up for the campaign course.
 
 2. **Course role for student**:
-    - Disabled: Selecting this option prevents the user from assigning roles for the selected course.
-    - Roles: Select the system role in the options to assign the user to the selected course.
+    - Disabled: Selecting this option prevents the user from assigning roles for the selected course context.
+    - Roles: Select the available roles in the option to assign the user to the selected course context.
 
 3. **Course role for "Parent" user**:
     - Disabled: Selecting this option prevents the "Parent" user from assigning system roles.
-    - Roles: Select the system role from the options to assign the "Parent" user to the selected course.
+    - Roles: Select the available roles from the options to assign the 'Parent' user to the selected course.
 
 4. **Groups**:
     - Disabled: This option disables the group for the user in the selected course.
-    - Campaign: This option allows the creation of a new group with the Campaign's title in the selected course when the user signs up for the campaign.
-    - Per User: This option allows the creation of a new group with the user's name in the selected course when the user signs up for the campaign.
+    - Campaign: This option allows the creation of a new group with the Campaign's title and assigns the user to that group when the user signs up for the campaign.
+    - Per User: This option allows the creation of a new group with the user's name who created the campaign and assigns the user to that group when the user signs up for the campaign.
 
-***Group messaging***:
-   - Enable or disable the Group Messaging option here for the campaign course; set it in the course settings.
-- If the 'Disabled' option is selected for the 'Group' setting, the 'Group Messaging' option will be hidden.
+        ***Group messaging***:
+        - Enable or disable the "Group Messaging" option for the campaign course.
+        - If the 'Disabled' option is selected for the 'Group' setting, the 'Group Messaging' option will be hidden.
 
-***Group enrolment key***:
-- Enable or disable the Group Enrolment Key option here for the campaign course; set it in the course settings.
-- If the 'Disabled' option is selected for the 'Group' setting, the 'Group Enrolment key' option will be hidden.
+        ***Group enrolment key***:
+        - Enable or disable the "Group Enrolment Key" option for the campaign course.
+        - If the 'Disabled' option is selected for the 'Group' setting, the 'Group Enrolment key' option will be hidden.
 
 
 5. **Group Capacity**:
     - The number specified in the 'Group capacity' option represents the maximum number of users who can utilize the 'Group enrollment key' to access the course.
+    - If '0' is entered in the input value, the capacity is considered unlimited.
     - If the 'Disabled' option is selected for the 'Group' setting, the 'Group Capacity' option will be hidden.
 
 6. **Grouping**:
-    - Disabled: This option prevents the user from being grouped in the selected course.
-    - Selecting the option in the 'Grouping' settings allows the user to join that specific grouping in the campaign course.
+    - Disabled: This option prevents the user from being grouped.
+    - Select the grouping in the 'Grouping' option that allows the creation of the selected group within that grouping.
     - When the 'Disabled' option is selected for the 'Group' setting, the 'Grouping' option will be hidden.
 
 ![campaign-course](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/2b264803-006d-4ab0-8256-a89d219f57c2)
@@ -601,6 +602,27 @@ The concept of magic campaign in Magic authentication allows users to create cus
 **Form fields**
 
 Form fields in the campaign allow customization of the user signup form. These fields include default Moodle profile fields as well as custom user profile fields. These fields can be used to customize the signup form for each campaign. The campaign owner can select the desired form fields and configure their visibility and requirement settings accordingly.
+
+1. **Authentication method**:
+    - **Manual accounts**:
+        - This process involves the manual verification of user accounts by system administrators or authorized personnel.
+    - **No Login**:
+        -No-Login denotes a system or feature that provides access to certain functionalities or information without requiring users to log in with traditional credentials, offering quick and anonymous access.
+    - **Email-based self-registration**:
+        - In this method, users register themselves by providing necessary information through an email-based system.
+    - **OAuth2**:
+        - OAuth2 is a protocol that allows secure authorization and authentication, commonly used for third-party application access to user data.
+    - **Magic authentication**:
+        - Users no longer need to remember and enter their usernames and passwords to access the Moodle site. Instead, they can use a magic link that is sent to their email address, providing them with direct access to the Moodle platform.
+
+2. **Enrolment key**:
+
+    - If a user enters a valid enrollment key here, they will be added to the course or course group associated with that enrollment key. No payment will be required, as this functions as a 'coupon.' It should be possible to pass the enrollment key as an encrypted parameter via the URL.
+
+        - **Disabled**: The default state where the field is not added to the form.
+        - **Strict**: A valid enrollment key for the selected campaign course must be provided; other enrollment keys won't be accepted. This requires a campaign course to be set up.
+        - **Required**: A valid enrollment key needs to be provided.
+        - **Optional**: A valid enrollment key can be provided.
 
 Each form field can be configured with the following options:
 
