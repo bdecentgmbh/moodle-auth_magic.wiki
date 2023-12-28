@@ -389,6 +389,39 @@ However, when the "Auto create users" checkbox is set to true:
 
 ![Moodle 411 Demo_ Log in to the site](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/055f2243-beb5-4dd9-8ec2-7dba0968259c)
 
+## Report sources: Payment transactions
+
+It indicates a specialized approach to reporting on payment transactions, where the authentication method, is integrated into the process.
+
+**Filters**:
+- This option aids in filtering the User object, Payment gateway, Origin, and Status.
+
+![payment-transaction-filter](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/b89390d2-1b02-44f9-8f1a-17d6d49ed97b)
+
+
+**Name**:
+- This field refers to the name associated with the payment transaction.
+
+**Payment Gateway**:
+- This section is likely for specifying the payment gateway through which the transaction was processed. It could include popular gateways like PayPal, Stripe, or others.
+
+**Fullname with link**:
+- This field displays the full name with a link leading to the user's profile page.
+
+**Cost**:
+- This is where the monetary value of the payment transaction is recorded.
+
+**Currency**:
+- The currency field indicates the type of currency in which the payment transaction occurred. It could be USD, EUR, or any other applicable currency code.
+
+**Date**:
+- This field is designed to capture the date of the payment transaction, facilitating the tracking of the timeline of financial activities.
+
+**Payment Status**:
+- This section provides information about the status of the payment transaction, indicating whether it was successful, pending, declined, or has another status.
+
+![payment-transaction-report](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/712218d8-fef4-433e-b37f-4bc6f7e6dd2f)
+
 
 ## Feature: Magic campaign
 
@@ -516,6 +549,53 @@ The concept of magic campaign in Magic authentication allows users to create cus
      - Redirect to URL: Enter the URL to which the user should be redirected after submission.
 
 ![redirect](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/958e51ea-d06c-4f5d-8d14-3e76c3481342)
+
+**Approval**
+1. **Type**:
+    - Information: A notification (with a confirmation link) is sent upon sign-up for the 'parent' user.
+    - Approval roles: Please select the roles for the parent user, considering all user contexts and the system roles available on the platform.
+
+![approval-campaign](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/8a5c8500-01a5-4b84-8f5a-e93dedcb75d0)
+
+
+**Campaign Course**
+1. **Campaign course**:
+    - Disabled: Selecting this option disables the user from auto-enrolling in the campaign course.
+    - Course1: Selecting the course will enroll the user in the selected course after signing up for the campaign course.
+
+2. **Course role for student**:
+    - Disabled: Selecting this option prevents the user from assigning roles for the selected course.
+    - Roles: Select the system role in the options to assign the user to the selected course.
+
+3. **Course role for "Parent" user**:
+    - Disabled: Selecting this option prevents the "Parent" user from assigning system roles.
+    - Roles: Select the system role from the options to assign the "Parent" user to the selected course.
+
+4. **Groups**:
+    - Disabled: This option disables the group for the user in the selected course.
+    - Campaign: This option allows the creation of a new group with the Campaign's title in the selected course when the user signs up for the campaign.
+    - Per User: This option allows the creation of a new group with the user's name in the selected course when the user signs up for the campaign.
+
+***Group messaging***:
+   - Enable or disable the Group Messaging option here for the campaign course; set it in the course settings.
+- If the 'Disabled' option is selected for the 'Group' setting, the 'Group Messaging' option will be hidden.
+
+***Group enrolment key***:
+- Enable or disable the Group Enrolment Key option here for the campaign course; set it in the course settings.
+- If the 'Disabled' option is selected for the 'Group' setting, the 'Group Enrolment key' option will be hidden.
+
+
+5. **Group Capacity**:
+    - The number specified in the 'Group capacity' option represents the maximum number of users who can utilize the 'Group enrollment key' to access the course.
+    - If the 'Disabled' option is selected for the 'Group' setting, the 'Group Capacity' option will be hidden.
+
+6. **Grouping**:
+    - Disabled: This option prevents the user from being grouped in the selected course.
+    - Selecting the option in the 'Grouping' settings allows the user to join that specific grouping in the campaign course.
+    - When the 'Disabled' option is selected for the 'Group' setting, the 'Grouping' option will be hidden.
+
+![campaign-course](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/2b264803-006d-4ab0-8256-a89d219f57c2)
+
 
 **Form fields**
 
