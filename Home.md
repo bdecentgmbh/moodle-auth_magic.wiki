@@ -18,6 +18,7 @@ The Magic Authentication plugin for Moodle is a convenient and secure authentica
 
 6. **Compatibility**: The Magic Authentication plugin is designed to work with the latest versions of Moodle, ensuring compatibility and seamless integration into your Moodle environment.
 
+
 ## Magic Authentication Pro — paid version
 
 The Magic Authentication Pro plugin is an enhanced version of the Magic Authentication plugin for Moodle. It introduces additional features that enhance the authentication and login experience for users. With this plugin, users can conveniently register by entering their email addresses. Administrators gain the ability to create and manage registration campaign, customize the login page to align with their organization's branding, and leverage a range of customization options. These enhancements result in a smoother and more user-friendly authentication and login process within Moodle.
@@ -28,7 +29,7 @@ The Magic Authentication Pro plugin is an enhanced version of the Magic Authenti
 
 2. **Magic Custom Login Page**: With the Magic Custom Login Page feature, you gain full control over the login page. A separate custom login page is created, enabling you to customize its appearance and layout. You can choose to display only one input field for the email address and conditionally show additional input elements based on the entered email address and its associated authentication method.
 
-3. **campaign**: The campaign feature allows users with the appropriate capabilities, such as site managers, to create registration forms. These forms can be customized visually, including the addition of a logo, text, and background image. You can pre-set profile information, reCAPTCHA, Payment, Redirect after form submission,  define form fields, set up enrolments, and assignments, and even manage capacity within the campaign.
+3. **Campaign**: The campaign feature allows users with the appropriate capabilities, such as site managers, to create registration forms. These forms can be customized visually, including the addition of a logo, text, and background image. You can pre-set profile information, reCAPTCHA, Payment, Redirect after form submission, Approval roles for Parent, Campaign course allows to define roles (student and their parent) and for the course Group & Grouping ,  define form fields, set up enrolments, and assignments, and even manage capacity within the campaign.
 
 4. **Allow User to Use Username for Login**: By enabling this feature, users have the option to enter their username instead of their email address in the login form. The plugin will determine the corresponding email address for the provided username and send the magic link to that associated email address. A global setting controls this behavior.
 
@@ -775,3 +776,10 @@ Added new features:
 - Security option (reCaptcha, Require email confirmation)
 - Redirect after campaign submission
 - Relative role assignment
+
+**[1.5] - 2024-01-05**
+
+New Features:
+
+- Course campaign, Approval setting in the campaign.
+- Report sources: Payment transactions.
