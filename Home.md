@@ -604,16 +604,7 @@ The concept of magic campaign in Magic authentication allows users to create cus
 Form fields in the campaign allow customization of the user signup form. These fields include default Moodle profile fields as well as custom user profile fields. These fields can be used to customize the signup form for each campaign. The campaign owner can select the desired form fields and configure their visibility and requirement settings accordingly.
 
 1. **Authentication method**:
-    - **Manual accounts**:
-        - This process involves the manual verification of user accounts by system administrators or authorized personnel.
-    - **No Login**:
-        -No-Login denotes a system or feature that provides access to certain functionalities or information without requiring users to log in with traditional credentials, offering quick and anonymous access.
-    - **Email-based self-registration**:
-        - In this method, users register themselves by providing necessary information through an email-based system.
-    - **OAuth2**:
-        - OAuth2 is a protocol that allows secure authorization and authentication, commonly used for third-party application access to user data.
-    - **Magic authentication**:
-        - Users no longer need to remember and enter their usernames and passwords to access the Moodle site. Instead, they can use a magic link that is sent to their email address, providing them with direct access to the Moodle platform.
+    - Authentication is the method enabling a user to access a Moodle site by validating their identity. Moodle offers diverse approaches for managing this process to ensure secure and controlled user access 
 
 2. **Enrolment key**:
 
@@ -630,7 +621,7 @@ Each form field can be configured with the following options:
 
 2. **Optional**: The field will be visible on the campaign signup form, but users will have the choice to leave it blank if they prefer.
 
-3. **Hidden (use provided text)**: The field will not be visible on the campaign signup form, but the campaign owner can provide a custom value for this field in the backend.
+3. **Hidden (use provided text)**: The field will not be visible on the campaign signup     form, but the campaign owner can provide a custom value for this field in the backend.
 
 4. **Hidden (use default)**: The field will not be visible on the campaign signup form, but a default value will be used for this field in the backend.
 
