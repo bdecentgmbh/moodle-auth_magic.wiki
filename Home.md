@@ -569,7 +569,7 @@ The concept of magic campaign in Magic authentication allows users to create cus
     - Roles: Select the available roles in the option to assign the user to the selected course context.
 
 3. **Course role for "Parent" user**:
-    - Disabled: Selecting this option prevents the "Parent" user from assigning system roles.
+    - Disabled: Selecting this option prevents the "Parent" user from assigning roles for the course context.
     - Roles: Select the available roles from the options to assign the 'Parent' user to the selected course.
 
 4. **Groups**:
@@ -578,11 +578,11 @@ The concept of magic campaign in Magic authentication allows users to create cus
     - Per User: This option allows the creation of a new group with the user's name who created the campaign and assigns the user to that group when the user signs up for the campaign.
 
         ***Group messaging***:
-        - Enable or disable the "Group Messaging" option for the campaign course.
+        - Enable or disable the "Group Messaging" option for the campaign course groups.
         - If the 'Disabled' option is selected for the 'Group' setting, the 'Group Messaging' option will be hidden.
 
         ***Group enrolment key***:
-        - Enable or disable the "Group Enrolment Key" option for the campaign course.
+        - Enable or disable the "Group Enrolment Key" option for the campaign course groups.
         - If the 'Disabled' option is selected for the 'Group' setting, the 'Group Enrolment key' option will be hidden.
 
 
@@ -617,7 +617,7 @@ Form fields in the campaign allow customization of the user signup form. These f
 
 2. **Enrolment key**:
 
-    - If a user enters a valid enrollment key here, they will be added to the course or course group associated with that enrollment key. No payment will be required, as this functions as a 'coupon.' It should be possible to pass the enrollment key as an encrypted parameter via the URL.
+    - If a user enters a valid enrollment key here, they will be added to the course or course group associated with that enrollment key. No payment will be required, as this functions as a 'coupon.'
 
         - **Disabled**: The default state where the field is not added to the form.
         - **Strict**: A valid enrollment key for the selected campaign course must be provided; other enrollment keys won't be accepted. This requires a campaign course to be set up.
