@@ -604,10 +604,9 @@ The concept of magic campaign in Magic authentication allows users to create cus
 Form fields in the campaign allow customization of the user signup form. These fields include default Moodle profile fields as well as custom user profile fields. These fields can be used to customize the signup form for each campaign. The campaign owner can select the desired form fields and configure their visibility and requirement settings accordingly.
 
 1. **Authentication method**:
-    - Authentication is the method enabling a user to access a Moodle site by validating their identity. Moodle offers diverse approaches for managing this process to ensure secure and controlled user access 
+    - Moodle offers multiple methods to manage this process, ensuring secure and controlled user access. You can choose the authentication method that best aligns with the user's environmental needs and security requirements during signup.
 
 2. **Enrolment key**:
-
     - If a user enters a valid enrollment key here, they will be added to the course or course group associated with that enrollment key. No payment will be required, as this functions as a 'coupon.'
 
         - **Disabled**: The default state where the field is not added to the form.
