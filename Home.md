@@ -403,6 +403,12 @@ It indicates a specialized approach to reporting on payment transactions, where 
 **Name**:
 - This field refers to the name associated with the payment transaction.
 
+**Origin**:
+- The origin refers to the payment transaction associated with the course or campaign that the user has purchased.
+
+**Origin Linked**:
+- It provides a direct link to the course or campaign within the Moodle platform that is associated with the payment transaction.
+
 **Payment Gateway**:
 - This section is likely for specifying the payment gateway through which the transaction was processed. It could include popular gateways like PayPal, Stripe, or others.
 
@@ -421,7 +427,7 @@ It indicates a specialized approach to reporting on payment transactions, where 
 **Payment Status**:
 - This section provides information about the status of the payment transaction, indicating whether it was successful, pending, declined, or has another status.
 
-![payment-transaction-report](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/712218d8-fef4-433e-b37f-4bc6f7e6dd2f)
+![payment-transaction-report](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/d778f307-f862-43b9-b07b-97f0ef80ff4a)
 
 
 ## Feature: Magic campaign
