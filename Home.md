@@ -395,7 +395,7 @@ However, when the "Auto create users" checkbox is set to true:
 It indicates a specialized approach to reporting on payment transactions, where the authentication method, is integrated into the process.
 
 **Filters**:
-- This option aids in filtering the User object, Payment gateway, Origin, and Status.
+This option aids in filtering the User object, Payment gateway, Origin, and Status.
 
 ![payment-transaction-filter](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/b89390d2-1b02-44f9-8f1a-17d6d49ed97b)
 
