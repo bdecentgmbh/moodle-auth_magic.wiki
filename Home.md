@@ -554,7 +554,7 @@ The concept of magic campaign in Magic authentication allows users to create cus
 **Approval**
 1. **Type**:
     - Information: A notification (with a confirmation link) is sent upon sign-up for the 'parent' user mail.
-    - Approval roles: Please select the roles for the parent user, considering all user contexts and the system roles available on the platform.
+    - Approval roles: Please select the roles for the parent user, considering all user contexts roles available on the platform.
 
 ![approval-campaign](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/8a5c8500-01a5-4b84-8f5a-e93dedcb75d0)
 
