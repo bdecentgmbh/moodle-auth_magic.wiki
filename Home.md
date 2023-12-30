@@ -392,7 +392,7 @@ However, when the "Auto create users" checkbox is set to true:
 
 ## Report sources: Payment transactions
 
-It indicates a specialized approach to reporting on payment transactions, where the authentication method, is integrated into the process.
+It provide comprehensive insights into financial activities, combining authentication details with transaction reporting for a more holistic understanding.
 
 **Filters**:
 - This option aids in filtering the User object, Payment gateway, Origin, and Status.
