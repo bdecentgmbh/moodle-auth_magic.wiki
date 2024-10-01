@@ -324,7 +324,7 @@ To access the custom Magic login page in Magic Authentication, follow these step
 2. Navigate to "*`Site Administration > Plugins > Authentication > Manage authentication`*".
 3. Look for the "Common settings" section.
 4. Locate the "Alternate login URL" setting.
-5. In the field provided, enter the URL for your custom Magic login page. For example, set it to "https://yourmoodlesite//auth/magic/login.php".
+5. In the field provided, enter the URL for your custom Magic login page. For example, set it to "https://yourmoodlesite/auth/magic/signin.php".
 6. Save the changes.
 
 
