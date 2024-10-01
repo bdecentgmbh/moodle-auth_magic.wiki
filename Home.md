@@ -327,10 +327,7 @@ To access the custom Magic login page in Magic Authentication, follow these step
 5. In the field provided, enter the URL for your custom Magic login page. For example, set it to "https://yourmoodlesite/auth/magic/signin.php".
 6. Save the changes.
 
-
-![alternate-login](https://github.com/bdecentgmbh/moodle-auth_magic/assets/44221518/ef2c630c-2b5c-4df1-ad7d-90ba2954de45)
-
-
+![Magic-login-page](https://github.com/user-attachments/assets/f800630a-6980-416c-a0ae-504795d154cd)
 
 The magic login page offers a simplified and intuitive login experience by requesting only the user's email address initially. Once the email address is entered, the page dynamically adapts to show the relevant input fields based on the authentication method associated with that email.
 
