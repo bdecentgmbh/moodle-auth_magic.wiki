@@ -1019,3 +1019,13 @@ New Features:
 
 - Course campaign, Approval setting in the campaign.
 - Report sources: Payment transactions.
+
+**[1.6] - 2024-10-14**
+
+New Features:
+
+- Approval Type, Expiry, Restrict Access section in the campaign
+- Payment transaction: Bank Transference support
+- Report sources: Campaign
+- Report sources: Dash data source campaign
+- Campaigns for existing users
