@@ -541,7 +541,7 @@ The concept of magic campaign in Magic authentication allows users to create cus
 
 7. **Notify before expiry:** Once the expiration date is enabled, this option allows you to send notifications to users prior to the expiration date, ensuring they are aware of the upcoming expiration and can take necessary actions.
 
-![Campaign-expiry](https://github.com/user-attachments/assets/be5fca43-8f04-49ae-9d24-5f3de0bad222)
+![Campaign-expiry](https://github.com/user-attachments/assets/eafe0419-7c4d-4e3d-9ccc-594af79a5fdd)
 
 ### Redirect after form submission
 
@@ -746,7 +746,7 @@ Once the "Campaigns" report source is created as the custom report, the fields f
 
 The list of the campaign fields is explained here,
 
-https://github.com/Nithyanandan-lmsace/Magic/wiki#general-settings
+https://github.com/bdecentgmbh/moodle-auth_magic/wiki#general-settings
 
 The Campaigns report builder includes both "Conditions" and "Filters" options.
 
@@ -852,7 +852,7 @@ The list of the campaign fields for the Dash data source is explained here,
 **Logo Image (Linked):**
 - Provides a link to the logo image.
 
-https://github.com/Nithyanandan-lmsace/Magic/wiki#general-settings
+https://github.com/bdecentgmbh/moodle-auth_magic/wiki#general-settings
 
 
 ## Filters:
