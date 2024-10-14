@@ -563,9 +563,9 @@ The concept of magic campaign in Magic authentication allows users to create cus
 
     - **Opt-in:** For the Opt-in process, both the user’s and parent’s email addresses are required. Once the user enters their details in the magic campaign form, Moodle sends a welcome message with a generated password to both the learner and the parent. Only the parent will receive the confirmation link
 
-            ***New Parent Approval (Opt-in):***
+        ***New Parent Approval (Opt-in):***
 
-            - Only the parent’s email is required to create the campaign. Moodle sends a welcome message with a generated password to the parent. The learner and parent are then assigned their respective roles in the system.
+        - Only the parent’s email is required to create the campaign. Moodle sends a welcome message with a generated password to the parent. The learner and parent are then assigned their respective roles in the system.
 
     - **Campaign opt-out:** For the Campaign Opt-out process, both the user’s and parent’s email addresses are required. The confirmation link is sent to both the user and the parent, while the revoke link is sent only to the parent.
 
