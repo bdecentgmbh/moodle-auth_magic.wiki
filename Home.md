@@ -893,11 +893,27 @@ The conditions option allows the user to select criteria based on specific campa
 
 After creating the campaigns, when the existing user opens the campaign form. The user can see the three tabs with options "**Myself**", "**Team members**" and "**New user**"
 
+
 **Myself:** The user can submit the campaign to apply the campaign assignment for themselves. Since the user already exists in the system, no campaign form is required.
+
+- The user must have the capability:<br>
+"*`auth/magic:campaignself`*" at the site level
+
 
 **Team Member:** A user with a parent role can submit the campaign on behalf of other users (child users). No campaign form is necessary, as these users already exist.
 
+- The user must have the capability:<br>
+"*`auth/magic:campaignteam`*" at the site level<br>
+This ensures that only users with the necessary permissions can utilize the feature.
+
+
 **New User:** The user can submit the campaign for a new user by entering their details in a form.
+
+- The user must have the capability:<br>
+"*`auth/magic:campaignnew`*" at the site level.<br>
+This ensures that only users with the necessary permissions can utilize the feature.
+
+<br>
 
 ![Campaign-existing-user](https://github.com/user-attachments/assets/2cc01742-053b-416e-af6e-6d7789616045)
 
